@@ -1,0 +1,4 @@
+cmd/logs/
+**__debug**
+dist
+*.http
